@@ -1,0 +1,104 @@
+/* Body and general styles */
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-image: linear-gradient(rgb(10, 8, 8), rgb(138, 9, 9));
+    color: #fff;
+}
+
+/* Logo in the nav */
+.logo {
+    display: block;
+    margin: 20px auto;
+    width: 50px;
+    height: 50px;
+}
+
+/* Chat container */
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 955px;
+    height: 60vh;
+    background-color: #1a0a0a;
+    margin: 20px auto;
+    padding: 20px;
+    overflow-y: auto;
+    border: 2px solid #5c0000;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #5c0000;
+}
+
+/* Individual messages */
+.message {
+    padding: 10px 15px;
+    margin: 8px 12px;
+    border-radius: 10px;
+    max-width: 70%;
+    word-wrap: break-word;
+    font-size: 0.95rem;
+}
+
+/* Messages from others */
+.message.left {
+    align-self: flex-start;
+    background-color: #444; /* dark grey */
+    color: #fff;
+}
+
+/* Messages from self */
+.message.right {
+    align-self: flex-end;
+    background-color: #9b0000; /* dark red */
+    color: #fff;
+}
+
+/* System messages (joined/left) */
+.message.center {
+    align-self: center;
+    background-color: #333;
+    color: #ff4d4d;
+    font-style: italic;
+}
+
+/* Send message form */
+#send-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 955px;
+    margin: 0 auto 20px auto;
+}
+
+/* Message input */
+#messageInp {
+    flex: 1;
+    padding: 8px 12px;
+    border: 2px solid #5c0000;
+    border-radius: 6px;
+    height: 36px;
+    background-color: #1a0a0a;
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* Send button */
+.btn {
+    margin-left: 10px;
+    padding: 0 20px;
+    height: 36px;
+    border: 2px solid #5c0000;
+    border-radius: 6px;
+    background-color: #9b0000;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover effect for button */
+.btn:hover {
+    background-color: #5c0000;
+    color: #ffcccc;
+}
